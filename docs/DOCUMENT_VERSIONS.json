@@ -9,11 +9,11 @@
       "filename": "SciPost_LaTeX.zip",
       "manuscript_version": "journal-latex-2026-11-30",
       "member": "main.tex",
-      "sha256": "bb17bff9967bec4a527209040a4cfd46c0cd6ce5618a13b8d311ca85bb122891",
+      "sha256": "4903a761975128fead1ab56c02c8bde15222e666ac5f4c6a7cd484fadfa61081",
       "pdf_filename": "SciPost.pdf",
       "pdf_pages": 33,
-      "pdf_sha256": "103d9e6d4e061d06324fc72941ff2a9bcd08c12e991632eccc928df95894fe94",
-      "archive_sha256": "55a23148ef05dd39668718aeff5a342a4dc9a5414515e94094bbd3ee39911c5c"
+      "pdf_sha256": "f8f7ab6f8195a1cdf754d4038280116a7da156b3d0f661554e9e2b26b28d8432",
+      "archive_sha256": "3134678fdd77e651a590caf883eb293e91dbc92640d339958eedeabdf9789e7d"
     }
   ]
 }
