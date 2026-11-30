@@ -1,6 +1,6 @@
 # Manuscript and verification map
 
-Version 31.2 uses the Release 31 certificates cited in Ref. [24]. SciPost Tables 2 and 3 are PRA Tables II and III. `DOCUMENT_VERSIONS.json` identifies the manuscript files.
+Version 31.2 uses the Release 31 certificates cited in Ref. [24]. [DOCUMENT_VERSIONS.json](DOCUMENT_VERSIONS.json) identifies the SciPost manuscript files.
 
 | Manuscript location | Verifier entry | Result |
 | --- | --- | --- |

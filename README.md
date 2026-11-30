@@ -2,7 +2,7 @@
 
 Verification software for Appendix D of *Hybrid correlation generation with finite shared randomness* by Zihan Chen, Shengjun Wu, and Zeng-Bing Chen.
 
-Software version **31.2**, released on 23 November 2026, uses the two **Release 31** certificates cited in manuscript Ref. [24]. The manuscript supplies the analytic reductions, averaging, integration, and classification arguments connecting the finite checks to the theorems.
+Software version **31.2** uses the two **Release 31** certificates cited in manuscript Ref. [24]. The manuscript supplies the analytic reductions, averaging, integration, and classification arguments connecting the finite checks to the theorems.
 
 Use Python 3.8 or later with assertions enabled. The verifier and its tests use the Python standard library. From the directory containing `verify.py`, run
 
@@ -27,7 +27,7 @@ The complete run checks 49 support orbits, 2,744 global leaves, 467 local leaves
 
 The worked examples reproduce the support {0,3,12} in D.3 and the principal-row substitution for the (f,e) witness in D.4. The implementation is connected to the manuscript in [MANUSCRIPT_MAP.md](docs/MANUSCRIPT_MAP.md). The arithmetic and cover checks are described in [VERIFICATION_DETAILS.md](docs/VERIFICATION_DETAILS.md).
 
-The [manuscript registry](docs/DOCUMENT_VERSIONS.json) records the fingerprints of the 33-page SciPost Physics companion dated 30 November 2026 and the 20-page PRA companion dated 23 November 2026. The earlier SciPost and Word manuscripts are listed in the historical records. The current reference reports identify the SciPost companion revision.
+The [manuscript registry](docs/DOCUMENT_VERSIONS.json) records SHA-256 fingerprints for the 33-page SciPost Physics manuscript dated 30 November 2026, its LaTeX archive, and `main.tex`. The reference reports use the same manuscript identifier.
 
 All distributed text uses UTF-8 and LF line endings. `.gitattributes` preserves these bytes through Git checkout, including on Windows. `.gitignore` excludes generated reports and Python caches. The GitHub Actions workflow is configured to run integrity checks, complete verification, tests, and worked examples on Windows and Ubuntu with Python 3.8, 3.12, and 3.14.
 

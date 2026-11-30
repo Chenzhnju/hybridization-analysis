@@ -2,7 +2,7 @@
 
 对应论文 Hybrid correlation generation with finite shared randomness，作者为 Zihan Chen、Shengjun Wu 和 Zeng-Bing Chen。
 
-软件版本为 31.2，发布日期为 2026 年 11 月 23 日，证书版本为 Release 31。本次配套更新对应 2026 年 11 月 30 日的 SciPost 稿。LICENSE 采用 MIT，版权署名为上述三位作者。
+软件版本为 31.2，证书版本为 Release 31。LICENSE 采用 MIT，版权署名为上述三位作者。
 
 完整解压后，在含 verify.py 的目录运行以下命令。
 
@@ -17,7 +17,7 @@
 
 完整验证包含 49 个支撑轨道、2,744 个全局叶节点、467 个局部叶节点和 16,996 项局部行界，并拒绝 18 个故意设置的无效对照。
 
-每次运行的结果保存在 reports/ 的独立子目录，reports/latest.json 指向最新摘要。随包 reference_reports/ 保存对应 2026 年 11 月 30 日 SciPost 修订稿的参考运行报告。docs/DOCUMENT_VERSIONS.json 记录这份 33 页 SciPost 稿和 11 月 23 日的 20 页 PRA 稿。旧 SciPost 稿与 Word 稿列在历史记录中。
+每次运行的结果保存在 reports/ 的独立子目录，reports/latest.json 指向最新摘要。随包 reference_reports/ 对应 2026 年 11 月 30 日的 33 页 SciPost 稿。PDF、LaTeX 压缩包及其中 main.tex 的 SHA-256 见 docs/DOCUMENT_VERSIONS.json。
 
 在现有 GitHub 仓库 Chenzhnju/hybridization-analysis 中提交这次稿件配套更新。包内的 README.md、verify.py、certificates/ 和 tests/ 均对应仓库根目录。
 
@@ -27,4 +27,4 @@ CITATION.cff 记录 v31.2 的仓库地址和发布日期。若通过 Zenodo 发�
 
 仓库中的说明或引用信息变动后，先用 git add . 暂存需要发布的文件，再运行 python tools/update_manifest.py 更新 SHA256SUMS，然后重新执行四项检查并提交校验清单。软件或证书改动后还应刷新 reference_reports/ 中的运行证据并记录新版本。
 
-本文参考文献 [24] 引用 v31.2 软件和 Release 31 证书。本次 33 页 SciPost 稿的配套更新以普通 Git 提交发布。详细步骤见 docs/RELEASING.md。
+本文参考文献 [24] 引用 v31.2 软件和 Release 31 证书。发布步骤见 docs/RELEASING.md。
