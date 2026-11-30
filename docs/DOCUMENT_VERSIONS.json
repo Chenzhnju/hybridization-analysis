@@ -1,19 +1,22 @@
 {
   "verification_release": 31,
-  "companion_edition": "2026-11-23",
-  "manuscript_version": "journal-latex-2026-11-23",
+  "companion_edition": "2026-11-30",
+  "manuscript_version": "journal-latex-2026-11-30",
   "software_reference": 24,
   "documents": [
     {
-      "filename": "SciPost_LaTeX.zip",
+      "filename": "SciPost_排版修订稿_LaTeX.zip",
+      "manuscript_version": "journal-latex-2026-11-30",
       "member": "main.tex",
-      "sha256": "a92a566efb9f4de836ce5041dba1a8b91b332e1fca91ea71816ddef7ba4e1847",
-      "pdf_pages": 34,
-      "pdf_sha256": "b32e8459f4d460a4622d6b77f3bb1b29f462c8301a62e2df996dd5d2da50d4fe",
-      "archive_sha256": "7ad75dfd4db25954234507a7e90bb2fab04b6b3dae9c18c7044b5b681d721510"
+      "sha256": "bb17bff9967bec4a527209040a4cfd46c0cd6ce5618a13b8d311ca85bb122891",
+      "pdf_filename": "SciPost_排版修订稿.pdf",
+      "pdf_pages": 33,
+      "pdf_sha256": "103d9e6d4e061d06324fc72941ff2a9bcd08c12e991632eccc928df95894fe94",
+      "archive_sha256": "55a23148ef05dd39668718aeff5a342a4dc9a5414515e94094bbd3ee39911c5c"
     },
     {
       "filename": "PRA_LaTeX.zip",
+      "manuscript_version": "journal-latex-2026-11-23",
       "member": "main.tex",
       "sha256": "2d35082865a02959ecd51c93a295d5dc949061d8c0bd613c9d82c8df7583a6df",
       "pdf_pages": 20,
@@ -26,11 +29,20 @@
   "previous_software_archive_sha256": "b9fb5bff72cd1358f863729310b9ed2cc5fa90624388a571c1b5b85a4f8f913d",
   "historical_documents": [
     {
+      "filename": "SciPost_LaTeX.zip",
+      "manuscript_version": "journal-latex-2026-11-23",
+      "member": "main.tex",
+      "sha256": "a92a566efb9f4de836ce5041dba1a8b91b332e1fca91ea71816ddef7ba4e1847",
+      "pdf_pages": 34,
+      "pdf_sha256": "b32e8459f4d460a4622d6b77f3bb1b29f462c8301a62e2df996dd5d2da50d4fe",
+      "archive_sha256": "7ad75dfd4db25954234507a7e90bb2fab04b6b3dae9c18c7044b5b681d721510"
+    },
+    {
       "filename": "文章初稿_SciPost_Physics_正文与附录复核标红版.docx",
       "sha256": "18bccb29b73c0b662be3750ef48e61ee2ce98e57c5ad00e88acb631933891787",
       "pages": 32
     }
   ],
-  "distribution": "github-preparation",
+  "distribution": "github-companion-update",
   "source_software_archive_sha256": "aa719769cea65c88266f1f7af74d487dfa90f3541f1f9674bb5244a56ccf6c5a"
 }

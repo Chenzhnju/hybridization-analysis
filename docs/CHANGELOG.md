@@ -1,3 +1,7 @@
+# SciPost companion update for version 31.2
+
+30 November 2026. Register the 33-page SciPost Physics manuscript with SHA-256 fingerprints of the PDF, LaTeX archive, and its `main.tex` member. Identify the revision in new verification reports and record fresh runs of the Release 31 certificates. Ref. [24] cites the published `v31.2` software.
+
 # GitHub distribution of version 31.2
 
 23 November 2026. Add the MIT license, CFF software citation, Git attributes and ignore rules, Windows/Ubuntu continuous verification, and publication instructions. Normalize distribution text to LF, identify current and historical manuscript records separately, and refresh the checksums and reference reports. The release-preparation check compares executable source after line-ending normalization and both certificate byte sequences with version 31.2.

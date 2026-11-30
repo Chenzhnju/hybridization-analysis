@@ -2,10 +2,11 @@
   "status": "PASS",
   "software_version": "31.2",
   "certificate_release": 31,
-  "distribution": "GitHub preparation, 2026-11-23",
-  "source_software_archive_sha256": "aa719769cea65c88266f1f7af74d487dfa90f3541f1f9674bb5244a56ccf6c5a",
-  "run_id": "dbeee3dcefa548dab9ecbdaa9244d507",
-  "verification_source_equal_after_lf_normalization": true,
+  "distribution": "SciPost companion update, 2026-11-30",
+  "manuscript_version": "journal-latex-2026-11-30",
+  "baseline_commit": "58cb73f888436ca62f09157deff285d80ee723f0",
+  "run_id": "38b0b8a054ff4d9189009b7b0515a6e7",
+  "verification_source_equal_except_manuscript_version": true,
   "certificates_byte_identical": true,
   "mathematical_stage_results_match_original_31_2": true,
   "local_verification": {
@@ -30,32 +31,8 @@
       "negative_controls_rejected": 18
     }
   },
-  "citation_schema": {
-    "version": "1.2.0",
-    "status": "PASS"
-  },
   "python_3_8_syntax": "PASS",
   "github_actions": {
-    "configuration": "PASS",
-    "platforms": [
-      "ubuntu-22.04",
-      "windows-2022"
-    ],
-    "python_versions": [
-      "3.8",
-      "3.12",
-      "3.14"
-    ],
-    "execution": "Pending repository publication"
-  },
-  "git_checkout": {
-    "status": "PASS",
-    "core_autocrlf": [
-      "true",
-      "false"
-    ],
-    "identical_tracked_files": 44,
-    "manifest_regeneration": "PASS",
-    "windows_launcher": "PASS_EXACT_VERIFICATION"
+    "execution": "Pending publication of the companion update"
   }
 }

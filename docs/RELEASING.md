@@ -2,6 +2,12 @@
 
 The repository root is the directory containing `verify.py`, `README.md`, and `certificates/`. The GitHub repository is [hybridization-analysis](https://github.com/Chenzhnju/hybridization-analysis).
 
+## Updating a companion manuscript
+
+Register the new manuscript and its fingerprints in [DOCUMENT_VERSIONS.json](DOCUMENT_VERSIONS.json). Synchronize the report version in `verification_io.py` and record a fresh verification run in `reference_reports/`. Regenerate `SHA256SUMS` and run the checks below before committing. For the 30 November SciPost companion, publish these changes as a repository commit and cite the existing `v31.2` software and Release 31 certificates in Ref. [24].
+
+## Publishing a software release
+
 1. Create a local Git repository from this directory, stage the files including `.github/`, `.gitignore`, and `.gitattributes`, and review the initial commit. GitHub Desktop can publish the repository under the chosen account and visibility.
 2. Once the repository exists, add its actual URL as `repository-code` in `CITATION.cff`. Fill `date-released` with the actual release date when publishing. Use the identifier issued by the archive service when adding `doi`.
 3. After staging the intended release files, run `python tools/update_manifest.py` to refresh `SHA256SUMS`. Review and stage the resulting manifest.

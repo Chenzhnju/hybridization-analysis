@@ -1,11 +1,11 @@
 {
   "publication_revision": 31,
   "software_version": "31.2",
-  "manuscript_version": "journal-latex-2026-11-22",
-  "run_id": "dbeee3dcefa548dab9ecbdaa9244d507",
-  "started_utc": "2026-11-23T13:06:01.605734+00:00",
+  "manuscript_version": "journal-latex-2026-11-30",
+  "run_id": "38b0b8a054ff4d9189009b7b0515a6e7",
+  "started_utc": "2026-11-30T07:52:54.928444+00:00",
   "status": "PASS_EXACT_VERIFICATION",
-  "python_version": "3.14.6",
+  "python_version": "3.12.14",
   "proof_map": {
     "preliminaries": {
       "code": [
@@ -67,7 +67,7 @@
     "dyadic_cover.py": "8a750693b6daa720063ef52b313d7f7d358ff02dab08f7edd600977d7f80a366",
     "exact_intervals.py": "6ae5a4af0ae1e8b1c19c766fbaa04f23897f658d887ed0b4b8522d2e22027792",
     "exact_polynomials.py": "e4f03781d414b05132b3c8a0cbd11f20ae3325d607c51cff0de748d1b3abf718",
-    "verification_io.py": "095e8e9cc7bd6c42f3fb00441777502a16f4934b1309edc0f8e09377e08cfad2",
+    "verification_io.py": "b5acf570f5a4b77eb907ffbb9f976a568d419c287e8bd17814bb4b651abfc13b",
     "certificates/global.json": "356056e233784efe284faebea841b793983df5704a0beedf14d5b03f41aead1e",
     "certificates/local.json": "f7470e1bd776e48a6d57e0c367e901dd190a019cf15a9cd878db6ee195c3d5c0"
   },
@@ -86,6 +86,6 @@
   },
   "standard_library_only": true,
   "floating_point_in_acceptance_tests": false,
-  "finished_utc": "2026-11-23T13:06:02.925714+00:00",
-  "seconds": 1.321
+  "finished_utc": "2026-11-30T07:52:56.229974+00:00",
+  "seconds": 1.297
 }
