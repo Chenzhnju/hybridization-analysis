@@ -6,11 +6,11 @@
   "software_reference": 24,
   "documents": [
     {
-      "filename": "SciPost_排版修订稿_LaTeX.zip",
+      "filename": "SciPost_LaTeX.zip",
       "manuscript_version": "journal-latex-2026-11-30",
       "member": "main.tex",
       "sha256": "bb17bff9967bec4a527209040a4cfd46c0cd6ce5618a13b8d311ca85bb122891",
-      "pdf_filename": "SciPost_排版修订稿.pdf",
+      "pdf_filename": "SciPost.pdf",
       "pdf_pages": 33,
       "pdf_sha256": "103d9e6d4e061d06324fc72941ff2a9bcd08c12e991632eccc928df95894fe94",
       "archive_sha256": "55a23148ef05dd39668718aeff5a342a4dc9a5414515e94094bbd3ee39911c5c"
