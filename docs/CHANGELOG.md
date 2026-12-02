@@ -1,6 +1,6 @@
 # SciPost companion for version 31.2
 
-The companion covers the 33-page SciPost Physics manuscript corresponding to [arXiv:2611.31941v2](https://arxiv.org/abs/2611.31941v2). The manuscript registry records the PDF and LaTeX fingerprints. The reference reports document the full Appendix D verification. Manuscript Ref. [24] cites the published v31.2 software and Release 31 certificates.
+The companion covers the 33-page SciPost Physics manuscript corresponding to [arXiv:2611.31941v2](https://arxiv.org/abs/2611.31941v2). The manuscript registry records the PDF and LaTeX fingerprints. The reference reports record a complete run of the finite checks in Appendix D. The manuscript provides the analytic arguments that connect these checks to the results. Manuscript Ref. [24] cites the published v31.2 software and Release 31 certificates.
 
 # Version 31.2
 
