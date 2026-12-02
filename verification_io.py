@@ -10,7 +10,7 @@ import uuid
 
 PUBLICATION_REVISION = 31
 SOFTWARE_VERSION = '31.2'
-MANUSCRIPT_VERSION = 'journal-latex-2026-11-30'
+MANUSCRIPT_VERSION = 'arxiv-2611.31941v2'
 ROOT = Path(__file__).resolve().parent
 SOURCE_FILES = (
     'verify.py', 'verify_prerequisites.py', 'verify_global.py', 'verify_local.py',

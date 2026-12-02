@@ -17,7 +17,7 @@
 
 完整验证包含 49 个支撑轨道、2,744 个全局叶节点、467 个局部叶节点和 16,996 项局部行界，并拒绝 18 个故意设置的无效对照。
 
-每次运行的结果保存在 reports/ 的独立子目录，reports/latest.json 指向最新摘要。随包 reference_reports/ 对应 2026 年 11 月 30 日的 33 页 SciPost 稿。PDF、LaTeX 压缩包及其中 main.tex 的 SHA-256 见 docs/DOCUMENT_VERSIONS.json。
+每次运行的结果保存在 reports/ 的独立子目录，reports/latest.json 指向最新摘要。随包 reference_reports/ 对应 arXiv:2611.31941v2 的 33 页 SciPost 稿。PDF、LaTeX 压缩包及其中 main.tex 的 SHA-256 见 docs/DOCUMENT_VERSIONS.json。
 
 在现有 GitHub 仓库 Chenzhnju/hybridization-analysis 中提交这次稿件配套更新。包内的 README.md、verify.py、certificates/ 和 tests/ 均对应仓库根目录。
 

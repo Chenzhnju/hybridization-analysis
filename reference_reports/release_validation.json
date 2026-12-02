@@ -2,12 +2,11 @@
   "status": "PASS",
   "software_version": "31.2",
   "certificate_release": 31,
-  "manuscript_version": "journal-latex-2026-11-30",
-  "run_id": "38b0b8a054ff4d9189009b7b0515a6e7",
+  "manuscript_version": "arxiv-2611.31941v2",
+  "run_id": "1dceb51e3e2c44098ce74f3046a99f23",
   "local_verification": {
     "platform": "Windows",
     "python_versions": [
-      "3.12.14",
       "3.14.6"
     ],
     "complete_verification": "PASS_EXACT_VERIFICATION",

@@ -1,19 +1,19 @@
 {
   "verification_release": 31,
   "software_version": "31.2",
-  "companion_edition": "2026-11-30",
-  "manuscript_version": "journal-latex-2026-11-30",
+  "companion_edition": "2026-12-02",
+  "manuscript_version": "arxiv-2611.31941v2",
   "software_reference": 24,
   "documents": [
     {
-      "filename": "SciPost_LaTeX.zip",
-      "manuscript_version": "journal-latex-2026-11-30",
+      "filename": "SciPost_版式修订_LaTeX.zip",
+      "manuscript_version": "arxiv-2611.31941v2",
       "member": "main.tex",
-      "sha256": "654324dcfc40a624b8b53e4415d89badab9d148ad33b8afbbfbaa70c0d3d313b",
+      "sha256": "4d02bb752b529ccd149723e43c992e43df8ab4999625ddb6898ce3db5b6477cf",
       "pdf_filename": "SciPost.pdf",
       "pdf_pages": 33,
-      "pdf_sha256": "0f287e65fe936a02911f2c6290aeafbf5cabb55c6a294ca86c9c53961fe9897f",
-      "archive_sha256": "7374e78ff986434d8a6a5876273ee5f381861f710331beb02dceed363c64cf68"
+      "pdf_sha256": "85c1820a8464dbe5d461fa52c38c72259bb69c4dc3963fd8fa4333d8843589f8",
+      "archive_sha256": "53e103e7f9b4f923f80ada917a18915f61b8406825bd73631776e39549b3794a"
     }
   ]
 }

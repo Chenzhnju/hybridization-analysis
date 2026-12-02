@@ -44,7 +44,7 @@ The two principal rows have Φ = L. For the two exchanged-axis families the thir
 
 The local certificate stores only subdivision paths. Each family covers the closed rectangle [0,7/125] × [−1/20,1/20]. The interval endpoints are integers in units of 2⁻⁶⁴. Products, quotients and square roots are rounded outwards. Division requires a denominator interval excluding zero. Within each box, rows with the same u or v reuse that response's norm.
 
-For the two auxiliary witnesses in Table III (SciPost Table 3), Φ is affine in a and Δ at fixed response. The 320 comparisons cover all grid rows and the four rectangle corners at ζ = 2/3. The positive traces extend the strict bounds to larger ζ. The resulting limits on the exceptional weight are 7/19 and 1/3.
+For the two auxiliary witnesses in Table 3, Φ is affine in a and Δ at fixed response. The 320 comparisons cover all grid rows and the four rectangle corners at ζ = 2/3. The positive traces extend the strict bounds to larger ζ. The resulting limits on the exceptional weight are 7/19 and 1/3.
 
 ## D.5 and D.6
 

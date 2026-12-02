@@ -141,20 +141,20 @@
   "certificate_bytes": 155221,
   "standard_library_only": true,
   "floating_point_in_acceptance_tests": false,
-  "python_version": "3.12.14",
+  "python_version": "3.14.6",
   "python_implementation": "CPython",
   "sha256": {
     "certificates/global.json": "356056e233784efe284faebea841b793983df5704a0beedf14d5b03f41aead1e",
     "verify_global.py": "3b59889125365f626a2a668011c74d720a42820a1c973b180fb87e54af1a54d2",
     "grid_witness.py": "8b4bce3d846fbc08f0c4e3f6deb512c625c8d1bf528523dca5a47d085bc54c3a",
     "dyadic_cover.py": "8a750693b6daa720063ef52b313d7f7d358ff02dab08f7edd600977d7f80a366",
-    "verification_io.py": "b5acf570f5a4b77eb907ffbb9f976a568d419c287e8bd17814bb4b651abfc13b"
+    "verification_io.py": "e434171273f103a29df5a090b04b26bde87139b3c9d076850590924dafcc3c2b"
   },
-  "seconds": 0.234,
+  "seconds": 0.222,
   "software_version": "31.2",
-  "manuscript_version": "journal-latex-2026-11-30",
-  "run_id": "38b0b8a054ff4d9189009b7b0515a6e7",
-  "started_utc": "2026-11-30T07:52:54.928444+00:00",
+  "manuscript_version": "arxiv-2611.31941v2",
+  "run_id": "1dceb51e3e2c44098ce74f3046a99f23",
+  "started_utc": "2026-12-02T06:57:03.613968+00:00",
   "stage": "global",
-  "finished_utc": "2026-11-30T07:52:55.273361+00:00"
+  "finished_utc": "2026-12-02T06:57:03.934684+00:00"
 }

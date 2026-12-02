@@ -27,7 +27,7 @@ The complete run checks 49 support orbits, 2,744 global leaves, 467 local leaves
 
 The worked examples reproduce the support {0,3,12} in D.3 and the principal-row substitution for the (f,e) witness in D.4. The implementation is connected to the manuscript in [MANUSCRIPT_MAP.md](docs/MANUSCRIPT_MAP.md). The arithmetic and cover checks are described in [VERIFICATION_DETAILS.md](docs/VERIFICATION_DETAILS.md).
 
-The [manuscript registry](docs/DOCUMENT_VERSIONS.json) records SHA-256 fingerprints for the 33-page SciPost Physics manuscript dated 30 November 2026, its LaTeX archive, and `main.tex`. The reference reports use the same manuscript identifier.
+The [manuscript registry](docs/DOCUMENT_VERSIONS.json) records SHA-256 fingerprints for the 33-page SciPost Physics manuscript corresponding to [arXiv:2611.31941v2](https://arxiv.org/abs/2611.31941v2), its LaTeX archive, and `main.tex`. The reference reports use the same manuscript identifier.
 
 All distributed text uses UTF-8 and LF line endings. `.gitattributes` preserves these bytes through Git checkout, including on Windows. `.gitignore` excludes generated reports and Python caches. The GitHub Actions workflow is configured to run integrity checks, complete verification, tests, and worked examples on Windows and Ubuntu with Python 3.8, 3.12, and 3.14.
 

@@ -4,7 +4,7 @@ The repository root is the directory containing `verify.py`, `README.md`, and `c
 
 ## Updating a companion manuscript
 
-Register the new manuscript and its fingerprints in [DOCUMENT_VERSIONS.json](DOCUMENT_VERSIONS.json). Synchronize the report version in `verification_io.py` and record a fresh verification run in `reference_reports/`. Regenerate `SHA256SUMS` and run the checks below before committing. For the 30 November SciPost companion, publish these changes as a repository commit and cite the existing `v31.2` software and Release 31 certificates in Ref. [24].
+Register the new manuscript and its fingerprints in [DOCUMENT_VERSIONS.json](DOCUMENT_VERSIONS.json). Synchronize the report version in `verification_io.py` and record a fresh verification run in `reference_reports/`. Regenerate `SHA256SUMS` and run the checks below before committing. The SciPost companion cites the published `v31.2` software and Release 31 certificates in Ref. [24].
 
 ## Publishing a software release
 
